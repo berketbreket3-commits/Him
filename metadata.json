@@ -1,0 +1,6 @@
+{
+  "name": "Haile 90",
+  "description": "Offline-first 90-day hypertrophy and 10 kg scale-measured home training OS built for Haile.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
